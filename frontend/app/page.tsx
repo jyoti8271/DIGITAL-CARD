@@ -11,7 +11,7 @@ import {
 
 // --- Types & Interfaces ---
 interface Transaction {
-  id: str;
+  id: string;
   date: string;
   merchant: string;
   amount: number;
