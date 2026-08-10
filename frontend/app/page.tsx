@@ -99,7 +99,7 @@ export default function Dashboard() {
   const [payingBill, setPayingBill] = useState(false);
   const [redeeming, setRedeeming] = useState(false);
 
-  const API_BASE = "https://d8855dd0da91b8.lhr.life/api";
+  const API_BASE = "https://digital-card-backend-iule.onrender.com/api";
 
   // Prevent Next.js hydration issues with Recharts
   useEffect(() => {
